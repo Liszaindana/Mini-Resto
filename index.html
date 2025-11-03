@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Resto App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-gray-100 to-gray-200 min-h-screen flex justify-center p-4">
+  <div id="app" class="w-full max-w-4xl bg-white rounded-2xl shadow-lg p-5 sm:p-8">
+    
+    <!-- Header -->
+    <h1 class="text-2xl sm:text-3xl font-extrabold text-center text-gray-800 mb-8 flex items-center justify-center gap-2">
+      🍴 Mini Resto <span class="text-blue-600">App</span>
+    </h1>
+
+    <!-- Tambah Menu -->
+    <section class="mb-10">
+      <h2 class="text-lg sm:text-xl font-semibold text-gray-700 mb-4">Tambah Menu Makanan</h2>
+      <form id="formMenu" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input type="text" id="nama" placeholder="Nama Makanan"
+          class="border p-2 rounded focus:ring-2 focus:ring-blue-400 outline-none" required>
+        <input type="number" id="harga" placeholder="Harga (Rp)"
+          class="border p-2 rounded focus:ring-2 focus:ring-blue-400 outline-none" required>
+        <textarea id="deskripsi" placeholder="Deskripsi Makanan"
+          class="border p-2 rounded sm:col-span-2 focus:ring-2 focus:ring-blue-400 outline-none"></textarea>
+        <input type="text" id="foto" placeholder="URL Foto (opsional)"
+          class="border p-2 rounded sm:col-span-2 focus:ring-2 focus:ring-blue-400 outline-none">
+        <button type="submit"
+          class="sm:col-span-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition">+ Tambah Menu</button>
+      </form>
+    </section>
+
+    <!-- Daftar Menu -->
+    <section class="mb-10">
+      <h2 class="text-lg sm:text-xl font-semibold text-gray-700 mb-4">Daftar Menu</h2>
+      <div id="menuList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Daftar Pesanan -->
+    <section>
+      <h2 class="text-lg sm:text-xl font-semibold text-gray-700 mb-4">🛒 Daftar Pesanan</h2>
+      <ul id="orderList" class="divide-y divide-gray-200 bg-gray-50 rounded-lg p-3"></ul>
+      <p id="totalHarga" class="font-bold mt-3 text-right text-lg text-gray-800"></p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
